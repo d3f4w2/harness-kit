@@ -1,0 +1,15 @@
+# 依赖/构建
+node_modules/
+dist/
+
+# 外部文章原文（pdf2md 转出物 + 源 PDF，有版权考量不入库）
+articles/
+*.pdf
+
+# 系统噪音
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "harness-kit",
+  "description": "A staged workflow for building AI-agent projects: scope & design → implement without drift → evolve in an orderly way, plus cross-cutting tools and a shared engineering constitution.",
+  "owner": {
+    "name": "no_gen_mu"
+  },
+  "plugins": [
+    {
+      "name": "harness-kit",
+      "description": "Idea-to-code-to-evolution workflow for AI-agent projects: refactor-planner (scope & design) → impl-harness (implement without drift or amnesia) → evolution-harness (orderly evolution), with small-slice git commits, deterministic PDF→Markdown, anti-drift hooks, and a shared constitution of engineering principles.",
+      "author": {
+        "name": "no_gen_mu"
+      },
+      "category": "workflow",
+      "source": "./"
+    }
+  ]
+}

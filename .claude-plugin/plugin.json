@@ -1,0 +1,8 @@
+{
+  "name": "harness-kit",
+  "description": "A staged workflow for building AI-agent projects from idea to running code: scope & design (refactor-planner) → implement without drift or amnesia (impl-harness) → evolve in an orderly way as new inputs arrive (evolution-harness). Plus cross-cutting tools (small-slice git commits, deterministic PDF→Markdown) and a shared constitution of engineering principles. Anti-drift SessionStart/Stop/PreCompact hooks keep a single-source progress table alive across context windows.",
+  "version": "0.1.0",
+  "author": {
+    "name": "no_gen_mu"
+  }
+}
